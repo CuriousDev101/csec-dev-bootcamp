@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub User Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <header>
+            <div class="logo"><i class="fa-brands fa-github"></i></div>
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light theme">
+                ☀️ Light Mode
+            </button>
+
+            <h1>GitHub <span>User Finder</span></h1>
+            <p class="subtitle">
+                Discover GitHub developers, explore their profiles
+                and find amazing projects.
+            </p>
+        </header>
+
+        <form id="searchForm" class="search-form">
+            <input type="text" id="username" placeholder="Search GitHub username..." required>
+
+            <button type="submit">Search →</button>
+        </form>
+
+        <p id="status"></p>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
